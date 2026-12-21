@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+V01,"Normal valid input: reset=0, enable=1, input_a=1, input_b=1",output_y=1,output_y=1,PASS,Matches practice-data.csv case T08 and Boolean expression.
+V02,Synthetic missing-input case: input_a is blank,Reject/flag incomplete input; do not calculate output,Rejected by input validation; no output calculated,PASS,Synthetic validation case; blank input_a is not a valid binary value.
+V03,Synthetic constraint case: input_a=2,Reject/flag non-binary input; do not calculate output,Rejected by input validation; no output calculated,PASS,Synthetic validation case; allowed values for binary inputs are 0 and 1.
